@@ -6,10 +6,14 @@ Editorial-style, responsive portfolio for Vikas Mourya, Department Manager at H&
 Open `index.html` in a browser. No build tools required.
 
 ## Portrait
-Place the supplied portrait at `assets/vikas.webp`. The layout currently has a graceful placeholder until that image is added.
+The uploaded portrait still needs to be committed as `assets/vikas.webp`; the page displays a graceful placeholder until then.
 
-## Deploy
-Connect this repository to Cloudflare Pages (or deploy as a static site). Build command: leave blank. Build output directory: `/` (repository root).
+## Cloudflare Pages
+This repository is connected to the Cloudflare Pages project `vikas-mourya-portfolio`.
+- Production branch: `main`
+- Build command: none (static HTML/CSS/JS)
+- Build output directory: repository root (`/`)
+- Preview deployments: enabled for branches
 
 ## Notes
 Career dates and role descriptions are based on the profile details supplied by Vikas. The current H&M role summary is intentionally concise because detailed H&M responsibilities were not included in the supplied profile.
